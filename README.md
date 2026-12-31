@@ -14,7 +14,7 @@ I set up CRMs and build automations for sales teams. When a tool I need does not
 <td width="50%" valign="top"><a href="https://github.com/giorgiognol/ai-mega-guide"><img src="https://raw.githubusercontent.com/giorgiognol/ai-mega-guide/main/docs/demo.svg" width="100%" alt="Two free guides for sales teams, with templates and prompts"></a><br><b><a href="https://github.com/giorgiognol/ai-mega-guide">AI Mega Guide</a></b><br>Choose a CRM and get referrals on WhatsApp. Two guides, with templates and prompts.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/giorgiognol/job-auto-apply"><img src="https://raw.githubusercontent.com/giorgiognol/job-auto-apply/main/docs/demo.svg" width="100%" alt="Demo: the tool fills in a job application and lists the questions that need you"></a></td>
+<td width="50%" valign="top"><a href="https://github.com/giorgiognol/job-auto-apply"><img src="https://raw.githubusercontent.com/giorgiognol/job-auto-apply/main/docs/cover.png" width="100%" alt="Stop typing your name. A job application form filled in by the tool, with one question left for you."></a></td>
 <td width="50%" valign="top"><b><a href="https://github.com/giorgiognol/job-auto-apply">Job Auto Apply</a></b><br>Fill in job application forms with your own answers. It never invents one. Python, for Greenhouse, Lever and Ashby.<br><br>Prefer that I set it up for you? I install it and test it with you for €399, VAT included. <a href="https://www.linkedin.com/in/giorgiognoli">Write to me on LinkedIn</a>.</td>
 </tr>
 </table>
