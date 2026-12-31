@@ -1,8 +1,8 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Giorgio Gnoli, CRM and automation consultant in Ancona, Italy. Former Salesforce."></p>
 
-I set up CRMs and build automations for sales teams. When a tool I need does not exist, I build it. The ones that can help others end up here, free and open source.
+I set up CRMs and build automations for sales teams. When a tool I need does not exist, I build it. The ones that can help others end up here, for free.
 
-## Open source
+## Free tools and guides
 
 <table>
 <tr>
@@ -11,9 +11,11 @@ I set up CRMs and build automations for sales teams. When a tool I need does not
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/giorgiognol/claude-code-chat-search"><img src="https://raw.githubusercontent.com/giorgiognol/claude-code-chat-search/main/docs/demo.svg" width="100%" alt="Demo: a search finds an old Claude Code conversation"></a><br><b><a href="https://github.com/giorgiognol/claude-code-chat-search">Claude Code Chat Search</a></b><br>Find an old Claude Code conversation and resume it. One Python file.</td>
-<td width="50%" valign="top"><b>Next tool</b><br>Follow me and GitHub shows it in your feed.<br><br>Missing something in one of these? Open an issue in its repository.</td>
+<td width="50%" valign="top"><a href="https://github.com/giorgiognol/ai-mega-guide"><img src="https://raw.githubusercontent.com/giorgiognol/ai-mega-guide/main/docs/demo.svg" width="100%" alt="Two free guides for sales teams, with templates and prompts"></a><br><b><a href="https://github.com/giorgiognol/ai-mega-guide">AI Mega Guide</a></b><br>Choose a CRM and get referrals on WhatsApp. Two guides, with templates and prompts.</td>
 </tr>
 </table>
+
+Follow me and GitHub shows the next one in your feed. If something is missing, open an issue in its repository.
 
 ## On the Chrome Web Store
 
